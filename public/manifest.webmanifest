@@ -1,0 +1,20 @@
+{
+  "name": "KRISTA Lite — Non-Custodial Wallet",
+  "short_name": "KRISTA Lite",
+  "description": "Zero-sync SPV & Electrum light wallet for KristaTech (KRISTA) with Taproot, PoL lock protection, PSBT, and 17-language plain glossary.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#070b14",
+  "orientation": "portrait-primary",
+  "categories": ["finance", "utilities"],
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
