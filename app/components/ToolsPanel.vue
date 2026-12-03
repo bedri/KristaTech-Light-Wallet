@@ -195,7 +195,7 @@ onBeforeUnmount(() => {
           <input
             v-model="psbtRecipient"
             type="text"
-            placeholder="KT... / kt1p..."
+            placeholder="KT... / kt1q... / kt1p..."
             class="wallet-input font-mono text-xs"
           />
           <input

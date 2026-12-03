@@ -201,7 +201,7 @@ onBeforeUnmount(() => {
           required
           aria-describedby="send-recipient-hint"
           data-error="send-recipient-err"
-          placeholder="KT... / kt1p... / kristatech:..."
+          placeholder="KT... / kt1q... / kt1p... / kristatech:..."
           class="wallet-input font-mono text-xs sm:text-sm"
           @blur="handleRecipientBlur"
         />

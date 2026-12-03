@@ -51,7 +51,7 @@ const EN_UI = Object.freeze({
   bip38PassLabel: 'BIP38 Passphrase (required for 6P keys)',
   restoreWalletBtn: 'Restore & Encrypt Vault',
   watchInputLabel: 'Account xpub or KRISTA Address(es)',
-  watchInputHint: 'Paste an xpub/tpub or comma-separated KT... / kt1p... addresses',
+  watchInputHint: 'Paste an xpub/tpub or comma-separated KT... / kt1q... / kt1p... addresses',
   watchAddBtn: 'Open Watch-Only Wallet',
 
   unlockTitle: 'Unlock Your KRISTA Lite Vault',
@@ -84,7 +84,7 @@ const EN_UI = Object.freeze({
   paymentLabelOpt: 'Payment Label (optional)',
 
   recipientLabel: 'Recipient Address or kristatech: URI',
-  recipientHint: 'Accepts KT..., kt1p..., 7..., or a kristatech: payment link',
+  recipientHint: 'Accepts KT..., kt1q..., kt1p..., 7..., or a kristatech: payment link',
   recipientError: 'Enter a valid KRISTA address or kristatech: URI.',
   amountLabel: 'Amount (KRISTA)',
   amountError: 'Enter a valid positive KRISTA amount.',
@@ -214,7 +214,7 @@ const TR_UI: Readonly<Record<UiKey, string>> = Object.freeze({
   bip38PassLabel: 'BIP38 Parolası (6P anahtarları için gerekli)',
   restoreWalletBtn: 'Geri Yükle ve Şifrele',
   watchInputLabel: 'Hesap xpub veya KRISTA Adres(ler)i',
-  watchInputHint: 'xpub/tpub veya virgülle ayrılmış KT... / kt1p... adresleri girin',
+  watchInputHint: 'xpub/tpub veya virgülle ayrılmış KT... / kt1q... / kt1p... adresleri girin',
   watchAddBtn: 'İzleme Cüzdanını Aç',
 
   unlockTitle: 'KRISTA Lite Kasanızı Açın',
@@ -247,7 +247,7 @@ const TR_UI: Readonly<Record<UiKey, string>> = Object.freeze({
   paymentLabelOpt: 'Ödeme Etiketi (isteğe bağlı)',
 
   recipientLabel: 'Alıcı Adresi veya kristatech: URI',
-  recipientHint: 'KT..., kt1p..., 7... adresi veya kristatech: ödeme bağlantısı kabul eder',
+  recipientHint: 'KT..., kt1q..., kt1p..., 7... adresi veya kristatech: ödeme bağlantısı kabul eder',
   recipientError: 'Geçerli bir KRISTA adresi veya kristatech: bağlantısı girin.',
   amountLabel: 'Tutar (KRISTA)',
   amountError: 'Pozitif ve geçerli bir KRISTA tutarı girin.',
