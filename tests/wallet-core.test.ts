@@ -134,7 +134,7 @@ describe('KRISTA Lite Wallet Core & 17-Language UI', () => {
     assert.deepEqual(profAddrs.publicAddresses.taproot, [t0]);
   });
 
-  it('parses kristatech: URIs, protects locked UTXOs, builds PoL CLTV outputs & flags OP_RETURN 1000x fee', () => {
+  it('parses kristatech: URIs, protects locked UTXOs, builds PoL CLTV outputs & flags OP_RETURN memo', () => {
     const session = new UnlockedWalletSession({
       profileId: 'test',
       network: 'mainnet',
